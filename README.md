@@ -1,4 +1,3 @@
-# Projeto-ITP-C-digo-de-barras-EAN-8
 # Projeto ITP – Código de barras EAN-8
 
 ## Arquivos
